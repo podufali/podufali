@@ -11,8 +11,6 @@
 
 ---
 
-### Hello, I'm Volodymyr Podufalyy!
-
 ### :raising_hand_man: About Me :
  
 - :ukraine: I'm a Full Stack Developer from Ukraine.
